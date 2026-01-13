@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+h1 {
+    color: #003366;
+    margin-bottom: 0;
+}
+
+h2 {
+    color: #666;
+    margin-top: 5px;
+}
+
+h3 {
+    color: #003366;
+}
+
+hr {
+    border: 1px solid #ddd;
+}
